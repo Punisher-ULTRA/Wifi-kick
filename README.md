@@ -23,8 +23,8 @@ Wifi-kick is a tool for testing Wi-Fi network security. It allows you to perform
 ## Installation
 
 ```bash
-git clone https://github.com/Punisher-ULTRA/wifi-kick-ru.git
-cd wifi-kick-ru
+git clone https://github.com/Punisher-ULTRA/wifi-kick.git
+cd wifi-kick
 chmod +x wifi-kick.sh
 ```
 
